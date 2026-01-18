@@ -3,7 +3,7 @@ import { Box, Typography, Slider, Checkbox, FormGroup, FormControlLabel } from '
 import { useProducts } from '../context/ProductContext';
 import { Size, Brand } from '../types';
 
-const FilterPanel: React.FC = () => {
+const FilterPanel = () => {
   const { filters, updateFilters } = useProducts();
 
   const sizes: Size[] = ['S', 'M', 'L', 'XL'];

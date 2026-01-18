@@ -20,7 +20,7 @@ interface CartProps {
   onCheckout: () => void;
 }
 
-const Cart: React.FC<CartProps> = ({ open, onClose, onCheckout }) => {
+const Cart = ({ open, onClose, onCheckout }: CartProps) => {
   const { cart, removeFromCart, updateQuantity, getCartTotal } = useCart();
 
   return (
@@ -45,7 +45,7 @@ const Cart: React.FC<CartProps> = ({ open, onClose, onCheckout }) => {
                     <TextField
                       type="number"
                       value={item.quantity}
-                      onChange={(e) => 
+                      onChange={(e : any) => 
                         updateQuantity(item.id, item.size, parseInt(e.target.value))
                       }
                       size="small"
